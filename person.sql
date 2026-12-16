@@ -145,7 +145,7 @@ SELECT NAME, DOB, PHONE_NUMBER FROM PERSONS WHERE PERSONS_ID=1;
 SELECT PERSONS_ID FROM PERSONS  WHERE LENGTH(NAME=5);
 
 -- ============================================================
--- 19. Write query to change address from Mangalore to Hassan.
+-- 19. Write query to change address from Pune to Bangalore.
 -- ============================================================
 
 UPDATE PERSONS SET PERSONS_ADDRESS='BANGALORE' WHERE PERSONS_ID=7;
