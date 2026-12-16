@@ -154,7 +154,7 @@ WHERE SSN IN
 
 -- ============================================================
 -- DISPLAY TOTAL TRIP EXPENSES OF SALESPERSON RAHUL
--- Calculate the total expenses increased by the salesperson
+-- Calculate the total expenses incurred by the salesperson
 -- whose name is RAHUL.
 -- ============================================================
 
