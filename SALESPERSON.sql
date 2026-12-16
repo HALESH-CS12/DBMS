@@ -129,33 +129,28 @@ INSERT INTO EXPENSES VALUES
 
 SELECT * FROM EXPENSES;
 
-
 -- ============================================================
--- Q1:DISPLAY TRIP DETAILS WHERE EXPENSES EXCEED 5000
--- Retrieve all attributes of trips whose expense amount
--- is greater than Rs. 5000.
+-- GIVE THE DETAILS (ALL ATTRIBUTES OF THE TRIP RELATION)
+-- FOR TRIPS WHOSE EXPENSES EXCEED RS. 5000.
 -- ============================================================
 
 SELECT * FROM TRIP
 WHERE TRIP_ID IN 
 (SELECT TRIP_ID FROM EXPENSES GROUP BY TRIP_ID HAVING SUM(AMOUNT)>5000);
 
-
+ 
 -- ============================================================
--- DISPLAY SSN AND NAME OF SALESPERSONS WHO TRAVELLED TO
--- SAN FRANCISCO
--- Retrieve SSN and NAME from SALE table for salespersons
--- who travelled to SAN FRANCISCO.
+-- PRINT THE SSN AND THE NAME OF THE SALESPERSON WHO
+-- TRAVELLED TO SAN FRANCISCO.
 -- ============================================================
 
 SELECT SSN, NAME FROM SALE
 WHERE SSN IN
 (SELECT SSN FROM TRIP WHERE TO_CITY="SAN FRANCISCO");
 
--- ============================================================
--- DISPLAY TOTAL TRIP EXPENSES OF SALESPERSON RAHUL
--- Calculate the total expenses incurred by the salesperson
--- whose name is RAHUL.
+--- ============================================================
+-- PRINT THE TOTAL TRIP EXPENSES INCURRED BY THE
+-- SALESPERSON WITH THE NAME RAHUL.
 -- ============================================================
 
 SELECT SUM(AMOUNT) FROM EXPENSES
